@@ -5,14 +5,12 @@
 - 💻 **Software Developer** with a passion for creating automated solutions.
 - 🌱 **Continuous Learner** always exploring new technologies and methodologies to stay ahead in the tech industry.
 - 🎓 **Education:** High School graduated in Multimedia Technician.
-- 📫 **How to reach me:** alex.m.simoes@outlook.com
 
 ## Skills
 
 - **Languages:** Python, C#, Ansible, Powershell, Shell Script
 - **Tools:** Git, Docker, Jenkins, AWX
-- **Databases:** MySQL, PostgreSQL, Oracle
-- **Cloud:** Azure, Google Cloud Platform
+- **Cloud:** Azure
 
 ## Projects
 
