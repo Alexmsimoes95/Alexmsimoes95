@@ -22,4 +22,5 @@
   - **Description:** Project developed on-job to automate using ansible creation, edition and closing of jira tasks/issues.
 
 ## GitHub Stats
-![Alex GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alexmsimoes95)
+![Github Stats](https://github-readme-stats.vercel.app/api?username=Alexmsimoes95&show_icons=true&line_height=27)
+![Github Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Alexmsimoes95&line_height=10)
